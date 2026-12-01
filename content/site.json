@@ -9,7 +9,7 @@
   },
   "vendors": {
     "total_tables": 50,
-    "reserved_tables": 46,
+    "reserved_tables": 47,
     "price_per_table": "$35",
     "contacts": [
       {
@@ -34,7 +34,7 @@
       "date": "December 5th",
       "time": "9am-2pm",
       "tables_total": 50,
-      "tables_reserved": 46,
+      "tables_reserved": 47,
       "location": "Holiday Inn Manitowoc — Ballroom"
     }
   ],
