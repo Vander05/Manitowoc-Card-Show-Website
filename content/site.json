@@ -36,6 +36,13 @@
       "tables_total": 50,
       "tables_reserved": 49,
       "location": "Holiday Inn Manitowoc — Ballroom"
+    },
+    {
+      "date": "January 23rd",
+      "time": "9am - 2pm",
+      "location": "Holiday Inn Manitowoc — Ballroom",
+      "tables_total": 50,
+      "tables_reserved": 0
     }
   ],
   "gallery": [
