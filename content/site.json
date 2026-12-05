@@ -1,6 +1,6 @@
 {
   "event": {
-    "date_label": "Saturday, December 5th, 2026",
+    "date_label": "Saturday, January 23rd, 2026",
     "hours_label": "9:00 AM – 2:00 PM",
     "admission_label": "Free",
     "parking_label": "Free parking for all attendees and vendors",
@@ -8,8 +8,8 @@
     "loadin_label": "Vendor load-in and setup starts at 7:45 AM, ahead of the 9:00 AM open"
   },
   "vendors": {
-    "total_tables": 52,
-    "reserved_tables": 52,
+    "total_tables": 50,
+    "reserved_tables": 11,
     "price_per_table": "$35",
     "contacts": [
       {
@@ -31,18 +31,11 @@
   },
   "upcomingShows": [
     {
-      "date": "December 5th",
-      "time": "9am-2pm",
-      "tables_total": 52,
-      "tables_reserved": 52,
-      "location": "Holiday Inn Manitowoc — Ballroom"
-    },
-    {
       "date": "January 23rd",
       "time": "9am - 2pm",
       "location": "Holiday Inn Manitowoc — Ballroom",
       "tables_total": 50,
-      "tables_reserved": 0
+      "tables_reserved": 11
     }
   ],
   "gallery": [
