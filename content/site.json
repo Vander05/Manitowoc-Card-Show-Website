@@ -26,7 +26,7 @@
   },
   "upcomingShows": [
     {
-      "date": "January 23rd",
+      "date": "Saturday, January 23rd, 2027",
       "time": "9am - 2pm",
       "location": "Holiday Inn Manitowoc — Ballroom",
       "tables_total": 50,
@@ -62,9 +62,7 @@
     "facebook_url": "https://www.facebook.com/groups/1269203881695906/"
   },
   "maps": {
-    "parking_image": "",
-    "parking_note": "Where to park and where vendors should unload.",
-    "building_image": "",
-    "building_note": "How to get from the entrance to the ballroom."
+    "map_image": "/parking-map.jpg",
+    "map_note": "Green = dealer parking · Yellow = main parking · Red star = dealer entrance · Blue star = main entrance · Purple = showroom. Tap the map to open it full size."
   }
 }
