@@ -76,4 +76,18 @@ collections:
             fields:
               - { label: "Photo", name: "image", widget: "image" }
               - { label: "Caption (optional)", name: "caption", widget: "string", required: false }
-
+          - label: "Social links"
+            name: "social"
+            widget: "object"
+            fields:
+              - { label: "Instagram link (full https://www.instagram.com/... URL)", name: "instagram_url", widget: "string", required: false }
+              - { label: "Instagram handle (shown under the button)", name: "instagram_handle", widget: "string", required: false }
+              - { label: "Facebook group link", name: "facebook_url", widget: "string", required: false }
+          - label: "Maps"
+            name: "maps"
+            widget: "object"
+            fields:
+              - { label: "Parking map image", name: "parking_image", widget: "image", required: false }
+              - { label: "Parking map caption", name: "parking_note", widget: "string", required: false }
+              - { label: "Building map image", name: "building_image", widget: "image", required: false }
+              - { label: "Building map caption", name: "building_note", widget: "string", required: false }
