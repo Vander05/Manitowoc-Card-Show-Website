@@ -55,5 +55,16 @@
     {
       "image": "/images/gallery/img_8188.jpeg"
     }
-  ]
+  ],
+  "social": {
+    "instagram_url": "https://www.instagram.com/manitowoccardshow/",
+    "instagram_handle": "manitowoccardshow",
+    "facebook_url": "https://www.facebook.com/groups/1269203881695906/"
+  },
+  "maps": {
+    "parking_image": "",
+    "parking_note": "Where to park and where vendors should unload.",
+    "building_image": "",
+    "building_note": "How to get from the entrance to the ballroom."
+  }
 }
